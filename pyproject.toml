@@ -1,0 +1,12 @@
+[project]
+name = "cmdp"
+version = "1.0.0"
+description = "Contextual MDP Problem"
+readme = "README.md"
+requires-python = ">=3.10.12"
+
+dependencies = [
+    "networkx",
+    "numpy",
+    "matplotlib"
+]
